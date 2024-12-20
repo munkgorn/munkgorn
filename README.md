@@ -1,6 +1,5 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Codeing+is+not+my+job.+it+is+my+life.!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)](https://git.io/typing-svg)
-## 🧑‍💻 Me
-- 👋 Hi, I’m munkgorn (มังกร)
+## 🧑‍💻Hi, I’m munkgorn (มังกร)
 - 🎓 College : Computer Science BSRU 
 - 💼 Work : 
   - Sabuy Technology : Frontend (Extra Backend) (NodeJs ExpressJs, ReactJs, NextJs) (March 1, 2021 - Present 2024)
@@ -18,8 +17,9 @@
 
 ## 📚 Frameworks, Platforms and Libraries
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![NextJS](https://img.shields.io/badge/NextJS-black?style=for-the-badge&logo=next.js&logoColor=white)
+![ReactJS](https://img.shields.io/badge/reactJS-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![.net](https://img.shields.io/badge/.net-%2320232a.svg?style=for-the-badge&logo=.net&logoColor=%2361DAFB)
 ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
 ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -75,4 +75,5 @@
 
 ## 🧪 Testing
 ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white)
+![Playwright](https://img.shields.io/badge/-Playwright-%45ba4b?style=for-the-badge&logo=playwright&logoColor=green)
 
