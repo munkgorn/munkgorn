@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 
-const W = 720, H = 224, FS = 15, CH = FS * 0.62, X = 28;
-const C = { bg: "#0d1117", bar: "#161b22", border: "#30363d", text: "#e6edf3", dim: "#8b949e", green: "#3fb950", blue: "#58a6ff", purple: "#d2a8ff" };
+const W = 720, H = 250, FS = 15, CH = FS * 0.62, X = 28;
+const C = { bg: "#0d1117", bar: "#161b22", border: "#30363d", text: "#e6edf3", dim: "#8b949e", green: "#3fb950", red: "#f85149", blue: "#58a6ff", purple: "#d2a8ff" };
 const font = `font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="${FS}"`;
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/'/g, "&#39;");
@@ -36,10 +36,15 @@ const c2 = typed("t2", cmdX, L(3), "cat motto.txt", p2 + 0.3, 14, C.text);
 body.push(c2.svg);
 const motto = "Code isn't just my job. It's my life.";
 const m = typed("t3", X, L(4), motto, c2.end + 0.4, 18, C.green);
-body.push(m.svg);
+// The motto gets struck through and dimmed, then the honest version types in under it.
+const strike = m.end + 0.8;
+body.push(`<g>${m.svg}<animate attributeName="opacity" to="0.45" dur="0.3s" begin="${strike}s" fill="freeze"/></g>`);
+body.push(`<rect x="${X - 2}" y="${L(4) - 6}" height="2" width="0" fill="${C.red}"><animate attributeName="width" to="${(motto.length * CH + 4).toFixed(1)}" dur="0.45s" begin="${strike}s" fill="freeze"/></rect>`);
+const fix = typed("t4", X, L(5), "AI writes it now. I just press Enter.", strike + 0.9, 18, C.green);
+body.push(fix.svg);
 
-const p3 = m.end + 0.3;
-body.push(`<g opacity="0">${prompt(L(5))}<rect x="${cmdX}" y="${L(5) - FS + 2}" width="${CH}" height="${FS + 2}" fill="${C.text}"><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1s" begin="${p3}s" repeatCount="indefinite" calcMode="discrete"/></rect><animate attributeName="opacity" to="1" dur="0.01s" begin="${p3}s" fill="freeze"/></g>`);
+const p3 = fix.end + 0.3;
+body.push(`<g opacity="0">${prompt(L(6))}<rect x="${cmdX}" y="${L(6) - FS + 2}" width="${CH}" height="${FS + 2}" fill="${C.text}"><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1s" begin="${p3}s" repeatCount="indefinite" calcMode="discrete"/></rect><animate attributeName="opacity" to="1" dur="0.01s" begin="${p3}s" fill="freeze"/></g>`);
 
 const dots = [["#ff5f57", 22], ["#febc2e", 42], ["#28c840", 62]].map(([f, cx]) => `<circle cx="${cx}" cy="20" r="6" fill="${f}"/>`).join("");
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
@@ -55,4 +60,4 @@ ${body.join("\n")}
 
 await mkdir("assets", { recursive: true });
 await writeFile("assets/hero.svg", svg);
-console.log(`hero.svg done, motto finishes at ${m.end.toFixed(1)}s`);
+console.log(`hero.svg done, last line finishes at ${fix.end.toFixed(1)}s`);

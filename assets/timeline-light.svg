@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-labelledby="timeline-light-title timeline-light-desc">
+<title id="timeline-light-title">Work experience timeline</title>
+<desc id="timeline-light-desc">Career timeline of Nithikorn Saenpanya from 2014 to the present, newest first: HarmonyX (current), The Xzentrix, WSOL, Friendly Soft Pro, iDESIGN, Dreamhatch and an iDESIGN internship, with bars sized to the length of each role; years with no change are collapsed.</desc>
+<line x1="104" y1="24" x2="104" y2="456" stroke="#d1d9e0" stroke-width="1"/>
+<line x1="92" y1="80" x2="100" y2="80" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="56" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2026</text>
+<line x1="92" y1="136" x2="100" y2="136" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="112" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2025</text>
+<line x1="92" y1="168" x2="100" y2="168" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="156" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">…</text>
+<line x1="92" y1="224" x2="100" y2="224" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="200" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2021</text>
+<line x1="92" y1="256" x2="100" y2="256" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="244" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">…</text>
+<line x1="92" y1="312" x2="100" y2="312" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="288" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2018</text>
+<line x1="92" y1="344" x2="100" y2="344" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="332" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">…</text>
+<line x1="92" y1="400" x2="100" y2="400" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="376" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2015</text>
+<line x1="92" y1="456" x2="100" y2="456" stroke="#d1d9e0" stroke-width="1"/>
+<text x="84" y="432" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2014</text>
+<line x1="108" y1="48" x2="144" y2="48" stroke="#1a7f37" stroke-width="1"/>
+<rect x="100" y="27.6" width="8" height="38.4" rx="4" fill="#1a7f37"/>
+<rect x="144" y="24" width="704" height="48" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<text x="160" y="44" fill="#1f2328" font-size="16" font-weight="600" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">HarmonyX Solution Co., Ltd.</text>
+<text x="832" y="44" text-anchor="end" fill="#1a7f37" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Apr 2026 – Present</text>
+<text x="160" y="62" fill="#59636e" font-size="12" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Senior Software Engineer, Full Stack</text>
+<path d="M108 88 H120 A8 8 0 0 1 128 96 V100 A8 8 0 0 0 136 108 H144" fill="none" stroke="#818b98" stroke-width="1"/>
+<rect x="100" y="66.0" width="8" height="42.0" rx="4" fill="#afb8c1"/>
+<rect x="144" y="84" width="704" height="48" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="160" y="104" fill="#1f2328" font-size="16" font-weight="600" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">The Xzentrix Co., Ltd.</text>
+<text x="832" y="104" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Jul 2025 – Mar 2026</text>
+<text x="160" y="122" fill="#59636e" font-size="12" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Software Engineer, Backend (contract)<tspan fill="#818b98"> · NPA/NPL management system · Go (Fiber), PostgreSQL, Directus, Kubernetes</tspan></text>
+<path d="M108 160 H120 A8 8 0 0 1 128 168 V160 A8 8 0 0 0 136 168 H144" fill="none" stroke="#818b98" stroke-width="1"/>
+<rect x="100" y="108.0" width="8" height="106.7" rx="4" fill="#afb8c1"/>
+<rect x="144" y="144" width="704" height="48" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="160" y="164" fill="#1f2328" font-size="16" font-weight="600" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">WSOL Public Company Limited</text>
+<text x="832" y="164" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Mar 2021 – Jun 2025</text>
+<text x="160" y="182" fill="#59636e" font-size="12" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Software Developer<tspan fill="#818b98"> · formerly Sabuy Infrastructure · React, Next.js, Node.js, .NET</tspan></text>
+<line x1="108" y1="256" x2="144" y2="256" stroke="#818b98" stroke-width="1"/>
+<rect x="100" y="214.7" width="8" height="83.3" rx="4" fill="#afb8c1"/>
+<rect x="144" y="232" width="704" height="48" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="160" y="252" fill="#1f2328" font-size="16" font-weight="600" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Friendly Soft Pro</text>
+<text x="832" y="252" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Apr 2018 – Feb 2021</text>
+<text x="160" y="270" fill="#59636e" font-size="12" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Fullstack Developer<tspan fill="#818b98"> · PHP</tspan></text>
+<line x1="108" y1="344" x2="144" y2="344" stroke="#818b98" stroke-width="1"/>
+<rect x="100" y="298.0" width="8" height="92.7" rx="4" fill="#afb8c1"/>
+<rect x="144" y="320" width="704" height="48" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="160" y="340" fill="#1f2328" font-size="16" font-weight="600" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">iDESIGN.CO.TH</text>
+<text x="832" y="340" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Mar 2015 – 2018</text>
+<text x="160" y="358" fill="#59636e" font-size="12" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">PHP Developer</text>
+<line x1="120" y1="412" x2="144" y2="412" stroke="#818b98" stroke-width="1"/>
+<rect x="112" y="404.7" width="8" height="14.0" rx="4" fill="#afb8c1"/>
+<rect x="144" y="388" width="704" height="48" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="160" y="408" fill="#1f2328" font-size="16" font-weight="600" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dreamhatch</text>
+<text x="832" y="408" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Sep 2014 – Nov 2014</text>
+<text x="160" y="426" fill="#59636e" font-size="12" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">iOS Developer</text>
+<path d="M108 424 H120 A8 8 0 0 1 128 432 V464 A8 8 0 0 0 136 472 H144" fill="none" stroke="#818b98" stroke-width="1"/>
+<rect x="100" y="400.0" width="8" height="51.3" rx="4" fill="#afb8c1"/>
+<rect x="144" y="448" width="704" height="48" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="160" y="468" fill="#1f2328" font-size="16" font-weight="600" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">iDESIGN.CO.TH</text>
+<text x="832" y="468" text-anchor="end" fill="#818b98" font-size="12" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Feb 2014 – Dec 2014</text>
+<text x="160" y="486" fill="#59636e" font-size="12" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">PHP Developer, Internship</text>
+</svg>
