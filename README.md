@@ -1,18 +1,17 @@
 <p align="center">
-  <img alt="Terminal: whoami prints Korn, Founder @ CORTEXS, Senior Software Engineer @ HarmonyX. Motto: Code isn't just my job. It's my life." src="assets/hero.svg">
+  <img alt="Terminal: whoami prints Korn, Founder @ CORTEXS, Senior Software Engineer @ HarmonyX. Motto: Code isn't just my job. It's my life. Struck through and replaced with: AI writes it now. I just press Enter." src="assets/hero.svg">
 </p>
 
-## 👋 Hi there! I'm Nithikorn, but you can call me Korn.
+## Hi there! I'm Nithikorn, but you can call me Korn.
 
 Founder of [CORTEXS](https://www.cortexs.app) and Senior Software Engineer at HarmonyX. Full stack developer since 2014. Go, TypeScript and Node.js on the backend, React and Next.js on the frontend. Lately I build developer tools around Claude Code and VS Code.
 
-- 🎓 Computer Science, BSRU
-- 👀 Interested in: how AI works under the hood, and how to manage, steer and keep AI under control
-- 🌱 Currently learning: Claude (Anthropic), MCP, AI, steering software development with AI agents
-- 🔥 Freelance: Closed, unless the price is right 💸
-- 🍺 Hobby: 🍻 ☕ 🎮 🎥
+- **Education:** Computer Science, BSRU
+- **Interests:** how AI works under the hood, and how to manage, steer and keep AI under control
+- **Currently learning:** Claude (Anthropic), MCP, AI, steering software development with AI agents
+- **Freelance:** Currently closed, open to selected projects
 
-## 🚀 Projects
+## Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -22,17 +21,14 @@ Founder of [CORTEXS](https://www.cortexs.app) and Senior Software Engineer at Ha
 | [copyline](https://github.com/munkgorn/copyline) | VS Code extension that copies the relative or full path with line number(s), e.g. `src/app.ts:18` | TypeScript |
 | [vscode-extension-json2yaml](https://github.com/munkgorn/vscode-extension-json2yaml) | VS Code extension that converts JSON to a YAML `requestBody` or response object | TypeScript |
 
-## 💼 Work
+## Work Experience
 
-- **HarmonyX Solution Co., Ltd.**: Senior Software Engineer, Full Stack (Apr 2026 – Present)
-- **The Xzentrix Co., Ltd.**: Software Engineer, Backend (contract). NPA/NPL management system with Go (Fiber), PostgreSQL, Directus, Kubernetes (Jul 2025 – Mar 2026)
-- **WSOL Public Company Limited** (formerly Sabuy Infrastructure Co., Ltd.): Software Developer. Admin and merchant web apps (React, Next.js), courier gateway and merchant APIs (Node.js, .NET) (Mar 2021 – Jun 2025)
-- **Friendly Soft Pro**: Fullstack Developer, PHP (Apr 2018 – Feb 2021)
-- **iDESIGN.CO.TH**: PHP Developer (Mar 2015 – 2018)
-- **Dreamhatch**: iOS Developer (Sep 2014 – Nov 2014)
-- **iDESIGN.CO.TH**: PHP Developer, Internship (Feb 2014 – Dec 2014)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img alt="Work experience timeline: HarmonyX Solution, Senior Software Engineer (Apr 2026 to present); The Xzentrix, Software Engineer, Backend (Jul 2025 to Mar 2026); WSOL Public Company Limited, Software Developer (Mar 2021 to Jun 2025); Friendly Soft Pro, Fullstack Developer (Apr 2018 to Feb 2021); iDESIGN.CO.TH, PHP Developer (Mar 2015 to 2018); Dreamhatch, iOS Developer (Sep 2014 to Nov 2014); iDESIGN.CO.TH, PHP Developer internship (Feb 2014 to Dec 2014)" src="assets/timeline-light.svg">
+</picture>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -94,7 +90,7 @@ Founder of [CORTEXS](https://www.cortexs.app) and Senior Software Engineer at Ha
 
 Also worked with: jQuery, Bootstrap, ESLint, Babel.
 
-## 📫 Contact
+## Contact
 
 - Email: [nithikorn.saen@gmail.com](mailto:nithikorn.saen@gmail.com)
 - LINE ID: munkgorn
